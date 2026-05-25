@@ -1,4 +1,4 @@
-# **HW4 Handout**
+# **Project Handout**
 
 In this assignment, we are introducing a new format for assignment delivery, designed to enhance your development workflow. The key motivations for this change are:
 
